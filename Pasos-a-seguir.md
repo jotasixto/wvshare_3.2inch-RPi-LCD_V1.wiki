@@ -1,4 +1,4 @@
-Welcome to the wvshare_3.2inch-RPi-LCD_V1 wiki!
+Pasos iniciales a seguir para configurar el LCD de 3.2 pulgadas de Wave Share.
 
 1. Copiar el kernel con drivers de la pantalla lcd en el sistema.
    * Descargar el archivo lcd3.2.raspberry-pi.tar.gz() en el sistema raspbian.
