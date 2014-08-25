@@ -12,7 +12,7 @@ Welcome to the wvshare_3.2inch-RPi-LCD_V1 wiki!
    * Ejecutar el escritorio gráfico en la LCD
       <br>**FRAMEBUFFER=/dev/fb1 startx -- -dpi 60**
 
-3. Configurar el driver del puntero tactil.
+3. Configurar el driver del puntero táctil.
    * Descargar el archivo xinput-calibrator_0.7.5-1_armhf() en el sistema raspbian.
    * Instalar este driver con el siguiente comando.
       <br>**sudo dpkg -i -B xinput-calibrator_0.7.5-1_armhf.deb**
@@ -20,4 +20,3 @@ Welcome to the wvshare_3.2inch-RPi-LCD_V1 wiki!
       <br>**DISPLAY=:0.0 xinput_calibrator**
       Como resultado de esta ejecución podemos establecer un archivo de configuración para el puntero táctil,
 guardando el resultado en el archivo **/etc/X11/xorg.conf.d/99-calibration.conf**
-
