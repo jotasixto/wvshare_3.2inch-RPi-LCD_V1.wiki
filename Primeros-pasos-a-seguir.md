@@ -1,7 +1,7 @@
 Pasos iniciales a seguir para configurar el LCD de 3.2 pulgadas de Wave Share.
 
 1. Copiar el kernel con drivers de la pantalla lcd en el sistema.
-   * Descargar el archivo lcd3.2.raspberry-pi.tar.gz() en el sistema raspbian.
+   * Descargar el archivo lcd3.2.raspberry-pi.tar.gz(wget https://github.com/jotasixto/wvshare_3.2inch-RPi-LCD_V1/blob/master/lcd3.2.raspberry-pi.tar.gz) en el sistema raspbian.
    * Ejecutar los siguientes comandos para descomprimir y copiar el kernal:
       <br>**tar xfv raspberry-pi.tar.gz**
       <br>**rm lcd3.2.raspberry-pi.tar.gz**
@@ -13,7 +13,7 @@ Pasos iniciales a seguir para configurar el LCD de 3.2 pulgadas de Wave Share.
       <br>**FRAMEBUFFER=/dev/fb1 startx -- -dpi 60**
 
 3. Configurar el driver del puntero táctil.
-   * Descargar el archivo xinput-calibrator_0.7.5-1_armhf() en el sistema raspbian.
+   * Descargar el archivo xinput-calibrator_0.7.5-1_armhf(wget https://github.com/jotasixto/wvshare_3.2inch-RPi-LCD_V1/blob/master/xinput-calibrator_0.7.5-1_armhf.deb) en el sistema raspbian.
    * Instalar este driver con el siguiente comando.
       <br>**sudo dpkg -i -B xinput-calibrator_0.7.5-1_armhf.deb**
    * Comprobar que este funciona correctamente ejecutando el siguiente comando, debe de estar ejecutándose(proceso vivo) un startx.
