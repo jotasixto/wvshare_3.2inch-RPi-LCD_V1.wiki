@@ -19,3 +19,5 @@ Webgrafía:
 <br>https://github.com/notro/fbtft/wiki/Framebuffer-use
 <br>https://github.com/notro/fbtft/wiki/SPI-interface-circuit
 <br>https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/touchscreen-install-and-calibrate
+<br>http://raspberrypi.stackexchange.com/questions/27714/how-to-install-waveshare-spotpear-4-inch-lcd-in-raspberrypi-2
+<br>https://github.com/notro/fbtft/issues/215
